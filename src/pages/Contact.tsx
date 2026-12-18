@@ -2,6 +2,7 @@ import { Mail, Phone, Instagram, Facebook, MapPin, Clock, Linkedin } from "lucid
 import { Card, CardContent } from "@/components/ui/card";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
+import SEO from "@/components/SEO";
 
 const Contact = () => {
 
@@ -28,6 +29,11 @@ const Contact = () => {
 
   return (
     <div className="min-h-screen">
+      <SEO
+        title="Contact DOT DESIGN TECH | Bangalore & Kundapura"
+        description="Contact DOT DESIGN TECH for graphic design, website development and digital marketing services. Call +91 96117 10816 or email dotdesign06@gmail.com."
+        path="/contact"
+      />
       <Header />
 
       {/* Hero Section */}

@@ -13,4 +13,4 @@ Allow: /
 User-agent: *
 Allow: /
 
-Sitemap: https://dotdesigntech.in/sitemap.xml
+Sitemap: https://www.dotdesigntech.in/sitemap.xml

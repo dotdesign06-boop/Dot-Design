@@ -6,6 +6,7 @@ import { Card, CardContent } from "@/components/ui/card";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import ClientsScroll from "@/components/ClientsScroll";
+import SEO from "@/components/SEO";
 
 const Home = () => {
   const [flippedCards, setFlippedCards] = useState<number[]>([]);
@@ -67,6 +68,11 @@ const Home = () => {
 
   return (
     <div className="min-h-screen">
+      <SEO
+        title="Graphic Design, Web & Marketing Agency | DOT DESIGN TECH"
+        description="DOT DESIGN TECH is a creative agency serving Bangalore and Kundapura with graphic design, branding, website development, SEO, digital marketing and ad films."
+        path="/"
+      />
       <Header />
 
       {/* Hero Section */}

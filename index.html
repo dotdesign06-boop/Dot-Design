@@ -7,29 +7,30 @@
     <script>
       if (["dotdesigntech.com", "www.dotdesigntech.com"].includes(window.location.hostname)) {
         window.location.replace(
-          `https://dotdesigntech.in${window.location.pathname}${window.location.search}${window.location.hash}`
+          `https://www.dotdesigntech.in${window.location.pathname}${window.location.search}${window.location.hash}`
         );
       }
     </script>
 
     <!-- Primary SEO -->
-    <title>DOT DESIGN TECH | Graphic Design, Web Development & Digital Marketing Agency</title>
-    <meta name="description" content="DOT DESIGN is a professional creative agency offering graphic design, branding, web development, digital marketing, and corporate ad film services. 8+ years of creative expertise helping businesses grow." />
+    <title>Graphic Design, Web & Marketing Agency | DOT DESIGN TECH</title>
+    <meta name="description" content="DOT DESIGN TECH is a creative agency serving Bangalore and Kundapura with graphic design, branding, website development, SEO, digital marketing and ad films." />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://dotdesigntech.in/" />
+    <link rel="canonical" href="https://www.dotdesigntech.in/" />
 
     <!-- Open Graph (Facebook / LinkedIn) -->
-    <meta property="og:title" content="DOT DESIGN – Creative Design & Digital Marketing Agency" />
-    <meta property="og:description" content="Transform your brand with expert design, branding, web development, and marketing services. 8+ years of experience delivering high-quality digital solutions." />
+    <meta property="og:title" content="Graphic Design, Web & Marketing Agency | DOT DESIGN TECH" />
+    <meta property="og:description" content="Creative services for businesses in Bangalore and Kundapura, including graphic design, branding, websites, SEO, digital marketing and ad films." />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://dotdesigntech.in/" />
-    <meta property="og:image" content="https://dotdesigntech.in/android-chrome-512x512.png" />
+    <meta property="og:url" content="https://www.dotdesigntech.in/" />
+    <meta property="og:image" content="https://www.dotdesigntech.in/android-chrome-512x512.png" />
+    <meta property="og:locale" content="en_IN" />
 
     <!-- Twitter Cards -->
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="DOT DESIGN – Creative Design & Digital Marketing" />
-    <meta name="twitter:description" content="Professional graphic design, branding, web development, and marketing solutions." />
-    <meta name="twitter:image" content="https://dotdesigntech.in/android-chrome-512x512.png" />
+    <meta name="twitter:title" content="Graphic Design, Web & Marketing Agency | DOT DESIGN TECH" />
+    <meta name="twitter:description" content="Creative services for businesses in Bangalore and Kundapura, including graphic design, branding, websites, SEO, digital marketing and ad films." />
+    <meta name="twitter:image" content="https://www.dotdesigntech.in/android-chrome-512x512.png" />
     <meta name="twitter:site" content="@dotdesign" />
 
     <!-- Icons -->
@@ -43,18 +44,39 @@
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
-      "@type": "Organization",
-      "name": "DOT DESIGN",
-      "url": "https://dotdesigntech.in",
-      "logo": "https://dotdesigntech.in/android-chrome-512x512.png",
-      "contactPoint": {
-        "@type": "ContactPoint",
-        "telephone": "+919611710816",
-        "contactType": "customer service"
-      },
-      "sameAs": [
-        "https://www.facebook.com/share/1Gf5XACLPz",
-        "https://www.instagram.com/dot.design06"
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://www.dotdesigntech.in/#organization",
+          "name": "DOT DESIGN TECH",
+          "url": "https://www.dotdesigntech.in/",
+          "logo": "https://www.dotdesigntech.in/android-chrome-512x512.png",
+          "email": "dotdesign06@gmail.com",
+          "telephone": "+919611710816",
+          "areaServed": [
+            { "@type": "City", "name": "Bengaluru" },
+            { "@type": "City", "name": "Kundapura" }
+          ],
+          "contactPoint": {
+            "@type": "ContactPoint",
+            "telephone": "+919611710816",
+            "email": "dotdesign06@gmail.com",
+            "contactType": "customer service"
+          },
+          "sameAs": [
+            "https://www.facebook.com/share/1Gf5XACLPz",
+            "https://www.instagram.com/dot.design06",
+            "https://www.linkedin.com/company/dot-design-tech/"
+          ]
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://www.dotdesigntech.in/#website",
+          "url": "https://www.dotdesigntech.in/",
+          "name": "DOT DESIGN TECH",
+          "publisher": { "@id": "https://www.dotdesigntech.in/#organization" },
+          "inLanguage": "en-IN"
+        }
       ]
     }
     </script>

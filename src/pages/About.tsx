@@ -3,6 +3,7 @@ import { Award, Target, Users, TrendingUp } from "lucide-react";
 import { Card, CardContent } from "@/components/ui/card";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
+import SEO from "@/components/SEO";
 
 const CounterAnimation = ({ end, suffix = "" }: { end: number; suffix?: string }) => {
   const [count, setCount] = useState(0);
@@ -88,6 +89,11 @@ const About = () => {
 
   return (
     <div className="min-h-screen">
+      <SEO
+        title="About DOT DESIGN TECH | Creative Agency"
+        description="Meet DOT DESIGN TECH, a creative agency providing design, branding, website development, digital marketing and production services."
+        path="/about"
+      />
       <Header />
 
       {/* Hero Section */}
